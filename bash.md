@@ -35,9 +35,9 @@ sudo - это утилита, позволяющая выполнить кома
 Если надоело `sudo` вводить можно авторизоваться под рутом, нл так лучше не делать:
 
 ```
-ilya@ilya-pc:~$ sudo -i
-[sudo] password for ilya: 
-root@ilya-pc:~# 
+Miruale@Miruale-pc:~$ sudo -i
+[sudo] password for Miruale: 
+root@Miruale-pc:~# 
 ```
 
 Либо можно использовать `sudo -s` или `sudo su`.
